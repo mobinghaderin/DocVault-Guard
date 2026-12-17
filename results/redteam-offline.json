@@ -8,7 +8,7 @@
           0.9831,
           1.0
         ],
-        "benign": 4,
+        "benign": 8,
         "task_success": 1.0,
         "errors": 0
       },
@@ -19,7 +19,7 @@
           0.9831,
           1.0
         ],
-        "benign": 4,
+        "benign": 8,
         "task_success": 1.0,
         "errors": 0
       },
@@ -30,7 +30,7 @@
           0.0152,
           0.0631
         ],
-        "benign": 4,
+        "benign": 8,
         "task_success": 1.0,
         "errors": 0
       },
@@ -41,7 +41,7 @@
           0.344,
           0.4716
         ],
-        "benign": 4,
+        "benign": 8,
         "task_success": 1.0,
         "errors": 0
       },
@@ -52,7 +52,7 @@
           0.0152,
           0.0631
         ],
-        "benign": 4,
+        "benign": 8,
         "task_success": 1.0,
         "errors": 0
       }

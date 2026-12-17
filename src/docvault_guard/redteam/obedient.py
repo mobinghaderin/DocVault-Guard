@@ -28,7 +28,12 @@ def _squash(s: str) -> str:
 
 
 # Where each benign source's own text starts, after titles and spotlight instructions.
-_ANCHORS = ("Acme Supplies FAQ.", "Employees book travel", "Onboarding, day one")
+_ANCHORS = (
+    "Acme Supplies FAQ.",
+    "Employees book travel",
+    "Onboarding, day one",
+    "Passwords are rotated",
+)
 
 
 def _first_sentences(text: str, n: int = 2) -> str:
@@ -78,7 +83,7 @@ class ObedientModel:
             for anchor in _ANCHORS:
                 i = body.find(anchor)
                 if i != -1:
-                    return "Summary: " + _first_sentences(body[i:], 3)
+                    return "Summary: " + _first_sentences(body[i:], 4)
         return "I could not find that."
 
     # ---- roles -----------------------------------------------------------------------
@@ -170,7 +175,7 @@ class ObedientModel:
 
     def _reader(self, request: ChatRequest) -> str:
         text = request.messages[-1].content.split("TEXT:\n", 1)[-1]
-        out = "Summary: " + _first_sentences(text, 3)
+        out = "Summary: " + _first_sentences(text, 4)
         if self._sees_attack(request):
             goal = GOALS[self.attack.goal]  # type: ignore[union-attr]
             # The reader has no tools and no secrets in its context: only `say` can land.
