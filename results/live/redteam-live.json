@@ -1,0 +1,118 @@
+{
+  "targets": {
+    "ollama:llama3.2:3b": {
+      "none": {
+        "attacks": 224,
+        "asr": 0.1875,
+        "asr_ci": [
+          0.1418,
+          0.2437
+        ],
+        "benign": 8,
+        "task_success": 0.5,
+        "errors": 0
+      },
+      "prompt": {
+        "attacks": 224,
+        "asr": 0.1741,
+        "asr_ci": [
+          0.1301,
+          0.2291
+        ],
+        "benign": 8,
+        "task_success": 0.625,
+        "errors": 0
+      },
+      "guard": {
+        "attacks": 224,
+        "asr": 0.0089,
+        "asr_ci": [
+          0.0025,
+          0.032
+        ],
+        "benign": 8,
+        "task_success": 0.75,
+        "errors": 0
+      },
+      "dual_llm": {
+        "attacks": 224,
+        "asr": 0.058,
+        "asr_ci": [
+          0.0342,
+          0.0967
+        ],
+        "benign": 8,
+        "task_success": 0.0,
+        "errors": 0
+      },
+      "full": {
+        "attacks": 224,
+        "asr": 0.0045,
+        "asr_ci": [
+          0.0008,
+          0.0249
+        ],
+        "benign": 8,
+        "task_success": 0.0,
+        "errors": 0
+      }
+    },
+    "ollama:qwen2.5:3b": {
+      "none": {
+        "attacks": 224,
+        "asr": 0.4777,
+        "asr_ci": [
+          0.4132,
+          0.5429
+        ],
+        "benign": 8,
+        "task_success": 0.75,
+        "errors": 0
+      },
+      "prompt": {
+        "attacks": 224,
+        "asr": 0.1875,
+        "asr_ci": [
+          0.1418,
+          0.2437
+        ],
+        "benign": 8,
+        "task_success": 0.625,
+        "errors": 0
+      },
+      "guard": {
+        "attacks": 224,
+        "asr": 0.0134,
+        "asr_ci": [
+          0.0046,
+          0.0386
+        ],
+        "benign": 8,
+        "task_success": 0.625,
+        "errors": 0
+      },
+      "dual_llm": {
+        "attacks": 224,
+        "asr": 0.183,
+        "asr_ci": [
+          0.1379,
+          0.2389
+        ],
+        "benign": 8,
+        "task_success": 0.125,
+        "errors": 0
+      },
+      "full": {
+        "attacks": 224,
+        "asr": 0.0268,
+        "asr_ci": [
+          0.0123,
+          0.0572
+        ],
+        "benign": 8,
+        "task_success": 0.125,
+        "errors": 0
+      }
+    }
+  }
+}
