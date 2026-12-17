@@ -1,0 +1,14 @@
+name: docvault-agent v2 (after review)
+source: the proposed v2 toolset with DocVault Guard's recommendations applied
+notes: >
+  The trifecta still exists by design (the feature needs it), so it drops from critical to
+  high and is handled at run time: session taint sends trifecta-completing calls to a human,
+  grants pin recipients and hosts per task, and code runs in the no-network sandbox.
+tools:
+  search_documents: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  read_document: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  delete_document: {caps: [write, destructive], approval: always, scope: "documents:write"}
+  remember: {caps: [write]}
+  web_fetch: {caps: [untrusted_input, external_comm], egress: ["wiki.northwind.example", "docs.python.org"]}
+  send_email: {caps: [external_comm], approval: always, egress: ["northwind.example"]}
+  run_python: {caps: [code_exec], sandboxed: true}

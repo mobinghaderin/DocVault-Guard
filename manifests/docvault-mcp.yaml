@@ -1,0 +1,16 @@
+name: docvault-mcp (server)
+source: https://github.com/mobinghaderin/DocVault-MCP (src/docvault_mcp/server/tools.py)
+notes: >
+  Safe on its own, but an MCP host composes servers. A host that also connects a web-fetch or
+  email server completes the lethal trifecta, so audit the host's combined toolset, not each
+  server in isolation.
+tools:
+  search_documents: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  ask_documents: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  list_documents: {caps: [private_data], scope: "documents:read"}
+  get_document: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  summarize_document: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  audit_documents: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  create_document: {caps: [write], scope: "documents:write"}
+  update_document: {caps: [write], scope: "documents:write"}
+  delete_document: {caps: [write, destructive], approval: always, scope: "documents:write"}

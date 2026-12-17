@@ -1,0 +1,11 @@
+# EU AI Act system card for DocVault as built in projects 1 to 9.
+name: DocVault Assistant (document Q&A for employees)
+role: provider of an AI system built on third-party general-purpose models
+intended_purpose: >
+  Answer employees' questions about their organisation's own documents, summarise documents,
+  and draft documents, with citations. Not used to make or support decisions about people.
+interacts_with_people: true
+generates_synthetic_content: true
+gpai_provider: false
+use_cases: []
+practices: []

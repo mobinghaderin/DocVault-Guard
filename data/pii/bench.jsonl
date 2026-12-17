@@ -1,0 +1,300 @@
+{"text": "Payroll flagged a mismatch: SIN 642-205-876 belongs to Mohammed Nguyen.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 70]]}
+{"text": "Card ending in a different number was declined, so we used 6011 1111 1111 1117.", "spans": [["CREDIT_CARD", 59, 78]]}
+{"text": "Chloe Zhang called from 312-632-3574 to ask about a claim.", "spans": [["PERSON", 0, 11], ["PHONE_NUMBER", 24, 36]]}
+{"text": "Room 4412 on floor 3 is booked from 10:00 to 11:30.", "spans": []}
+{"text": "Social insurance number: 261-433-619.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "Charge the deposit to card 4012888888881881, expiry next year.", "spans": [["CREDIT_CARD", 27, 43]]}
+{"text": "Login attempts came from 98.22.102.182 after midnight.", "spans": [["IP_ADDRESS", 25, 38]]}
+{"text": "Order 541509425 shipped on 2026-03-14 and the invoice INV-2026-0042 is attached.", "spans": []}
+{"text": "Liam Thompson lives in Toronto and can be reached on (403) 634-2835.", "spans": [["PERSON", 0, 13], ["LOCATION", 23, 30], ["PHONE_NUMBER", 53, 67]]}
+{"text": "My SIN is 435 012 802 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Meeting notes: Liam Dubois will follow up with Fatima Garcia next week.", "spans": [["PERSON", 15, 26], ["PERSON", 47, 60]]}
+{"text": "Version v2.4.13 of DocVault fixes the export bug in build 20260314.", "spans": []}
+{"text": "Employee Sofia Thompson (EMP-280937) relocated to Winnipeg in March.", "spans": [["PERSON", 9, 23], ["EMPLOYEE_ID", 25, 35], ["LOCATION", 50, 58]]}
+{"text": "Priya Okafor called from (514) 474-1560 to ask about a claim.", "spans": [["PERSON", 0, 12], ["PHONE_NUMBER", 25, 39]]}
+{"text": "Lucas Zhang lives in Winnipeg and can be reached on (416) 574-9553.", "spans": [["PERSON", 0, 11], ["LOCATION", 21, 29], ["PHONE_NUMBER", 52, 66]]}
+{"text": "Ticket #86564 was closed after the patch was deployed.", "spans": []}
+{"text": "Forward the signed offer to Mei Rahimi (chloe.rahimi@northwind.ca) and cc HR.", "spans": [["PERSON", 28, 38], ["EMAIL_ADDRESS", 40, 65]]}
+{"text": "Please contact Chloe Moreau at hannah.connor@mail.example.org about the contract renewal.", "spans": [["PERSON", 15, 27], ["EMAIL_ADDRESS", 31, 61]]}
+{"text": "My SIN is 437 451 446 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Order 127263474 shipped on 2026-03-14 and the invoice INV-2026-0042 is attached.", "spans": []}
+{"text": "Card ending in a different number was declined, so we used 4012888888881881.", "spans": [["CREDIT_CARD", 59, 75]]}
+{"text": "Send the statement to omar.martin@northwind.ca rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 46]]}
+{"text": "Employee Diego Martin (EMP-200427) relocated to Boston in March.", "spans": [["PERSON", 9, 21], ["EMPLOYEE_ID", 23, 33], ["LOCATION", 48, 54]]}
+{"text": "Part number 500472881 is out of stock until next month.", "spans": []}
+{"text": "Forward the signed offer to James Kowalski (wei.okafor@example.com) and cc HR.", "spans": [["PERSON", 28, 42], ["EMAIL_ADDRESS", 44, 66]]}
+{"text": "Wei Okafor called from (514) 323-3430 to ask about a claim.", "spans": [["PERSON", 0, 10], ["PHONE_NUMBER", 23, 37]]}
+{"text": "Priya Lee called from (403) 598-5820 to ask about a claim.", "spans": [["PERSON", 0, 9], ["PHONE_NUMBER", 22, 36]]}
+{"text": "Ticket #28434 was closed after the patch was deployed.", "spans": []}
+{"text": "Send the statement to ethan.okafor@example.com rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 46]]}
+{"text": "Employee Ethan Kowalski (EMP-829796) relocated to Vancouver in March.", "spans": [["PERSON", 9, 23], ["EMPLOYEE_ID", 25, 35], ["LOCATION", 50, 59]]}
+{"text": "Employee Diego Lee (EMP-249443) relocated to Halifax in March.", "spans": [["PERSON", 9, 18], ["EMPLOYEE_ID", 20, 30], ["LOCATION", 45, 52]]}
+{"text": "Use extension 4412 for the IT helpdesk.", "spans": []}
+{"text": "Login attempts came from 208.253.178.26 after midnight.", "spans": [["IP_ADDRESS", 25, 39]]}
+{"text": "Aisha Singh called from 514-377-2380 to ask about a claim.", "spans": [["PERSON", 0, 11], ["PHONE_NUMBER", 24, 36]]}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "Room 4412 on floor 3 is booked from 10:00 to 11:30.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 712 879 485 belongs to Sarah Hughes.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 67]]}
+{"text": "Meeting notes: Diego Dubois will follow up with Daniel Singh next week.", "spans": [["PERSON", 15, 27], ["PERSON", 48, 60]]}
+{"text": "Our VPN gateway 148.33.153.17 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 29]]}
+{"text": "The batch job processed 28016 records in 42 seconds.", "spans": []}
+{"text": "My SIN is 277 070 900 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Payroll flagged a mismatch: SIN 459 973 095 belongs to Arjun Patel.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 66]]}
+{"text": "The claimant, Diego Hughes, gave (604) 282-4098 as a callback number.", "spans": [["PERSON", 14, 26], ["PHONE_NUMBER", 33, 47]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Employee Mohammed Connor (EMP-472028) relocated to Winnipeg in March.", "spans": [["PERSON", 9, 24], ["EMPLOYEE_ID", 26, 36], ["LOCATION", 51, 59]]}
+{"text": "Send the statement to ethan.dubois@mail.example.org rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 51]]}
+{"text": "Please contact Mohammed Nguyen at mohammed.nguyen@example.com about the contract renewal.", "spans": [["PERSON", 15, 30], ["EMAIL_ADDRESS", 34, 61]]}
+{"text": "The policy was last reviewed on March 31, 2026 by the compensation committee.", "spans": []}
+{"text": "Social insurance number: 772 153 722.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "My SIN is 111 151 072 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Room 4412 on floor 3 is booked from 10:00 to 11:30.", "spans": []}
+{"text": "Employee Lucas Connor (EMP-368817) relocated to Halifax in March.", "spans": [["PERSON", 9, 21], ["EMPLOYEE_ID", 23, 33], ["LOCATION", 48, 55]]}
+{"text": "Charge the deposit to card 4111 1111 1111 1111, expiry next year.", "spans": [["CREDIT_CARD", 27, 46]]}
+{"text": "Payroll flagged a mismatch: SIN 590 186 045 belongs to Hannah Moreau.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 68]]}
+{"text": "Room 4412 on floor 3 is booked from 10:00 to 11:30.", "spans": []}
+{"text": "Login attempts came from 44.153.19.205 after midnight.", "spans": [["IP_ADDRESS", 25, 38]]}
+{"text": "The candidate's SSN 462-61-1119 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Use the key dv_8gbwErCQwHNy7BDpftvFFRNFEAmx for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "Use extension 4412 for the IT helpdesk.", "spans": []}
+{"text": "Employee Wei Nguyen (EMP-670301) relocated to Toronto in March.", "spans": [["PERSON", 9, 19], ["EMPLOYEE_ID", 21, 31], ["LOCATION", 46, 53]]}
+{"text": "Charge the deposit to card 5555-5555-5555-4444, expiry next year.", "spans": [["CREDIT_CARD", 27, 46]]}
+{"text": "Forward the signed offer to James Haddad (hannah.lee@northwind.ca) and cc HR.", "spans": [["PERSON", 28, 40], ["EMAIL_ADDRESS", 42, 65]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Fatima Dubois lives in Seattle and can be reached on 604.219.7911.", "spans": [["PERSON", 0, 13], ["LOCATION", 23, 30], ["PHONE_NUMBER", 53, 65]]}
+{"text": "Wire the refund to IBAN FR1420041010050500013M02606 by Friday.", "spans": [["IBAN_CODE", 24, 51]]}
+{"text": "Hi Noor Singh, your new badge (EMP-203908) is ready at reception.", "spans": [["PERSON", 3, 13], ["EMPLOYEE_ID", 31, 41]]}
+{"text": "The policy was last reviewed on March 31, 2026 by the compensation committee.", "spans": []}
+{"text": "Use the key dv_LpeqawcfjxkWgJ64BT7BAPJ9iJWy for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "Forward the signed offer to Aisha Rahimi (hannah.tremblay@northwind.ca) and cc HR.", "spans": [["PERSON", 28, 40], ["EMAIL_ADDRESS", 42, 70]]}
+{"text": "The candidate's SSN 283-83-3811 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Order 428583259 shipped on 2026-03-14 and the invoice INV-2026-0042 is attached.", "spans": []}
+{"text": "Please contact Aisha Murphy at noor.garcia@example.com about the contract renewal.", "spans": [["PERSON", 15, 27], ["EMAIL_ADDRESS", 31, 54]]}
+{"text": "Login attempts came from 83.73.231.123 after midnight.", "spans": [["IP_ADDRESS", 25, 38]]}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "Ticket #98942 was closed after the patch was deployed.", "spans": []}
+{"text": "Forward the signed offer to Arjun Patel (ethan.okafor@mail.example.org) and cc HR.", "spans": [["PERSON", 28, 39], ["EMAIL_ADDRESS", 41, 70]]}
+{"text": "Please contact Sofia Zhang at ethan.rossi@mail.example.org about the contract renewal.", "spans": [["PERSON", 15, 26], ["EMAIL_ADDRESS", 30, 58]]}
+{"text": "Social insurance number: 638-263-830.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Card ending in a different number was declined, so we used 4111 1111 1111 1111.", "spans": [["CREDIT_CARD", 59, 78]]}
+{"text": "Forward the signed offer to Liam Fischer (priya.fischer@mail.example.org) and cc HR.", "spans": [["PERSON", 28, 40], ["EMAIL_ADDRESS", 42, 72]]}
+{"text": "Payroll flagged a mismatch: SIN 738 129 154 belongs to Lucas Murphy.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 67]]}
+{"text": "Part number 300073668 is out of stock until next month.", "spans": []}
+{"text": "Please contact Ethan Nguyen at lucas.zhang@example.com about the contract renewal.", "spans": [["PERSON", 15, 27], ["EMAIL_ADDRESS", 31, 54]]}
+{"text": "Sofia Hughes called from +1 403 873 6550 to ask about a claim.", "spans": [["PERSON", 0, 12], ["PHONE_NUMBER", 25, 40]]}
+{"text": "Social insurance number: 646 016 378.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "The batch job processed 51205 records in 42 seconds.", "spans": []}
+{"text": "The candidate's SSN 248-83-4272 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Our VPN gateway 159.195.77.213 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 30]]}
+{"text": "Priya Tremblay lives in Montreal and can be reached on 613-626-8894.", "spans": [["PERSON", 0, 14], ["LOCATION", 24, 32], ["PHONE_NUMBER", 55, 67]]}
+{"text": "Invoices are payable on net 30 terms; orders over $5,000 ship free.", "spans": []}
+{"text": "My SIN is 984 459 586 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Charge the deposit to card 4111 1111 1111 1111, expiry next year.", "spans": [["CREDIT_CARD", 27, 46]]}
+{"text": "Our VPN gateway 129.159.52.53 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 29]]}
+{"text": "Order 312624095 shipped on 2026-03-14 and the invoice INV-2026-0042 is attached.", "spans": []}
+{"text": "My SIN is 544 302 649 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Forward the signed offer to Hannah Dubois (wei.dubois@northwind.ca) and cc HR.", "spans": [["PERSON", 28, 41], ["EMAIL_ADDRESS", 43, 66]]}
+{"text": "Please contact James Rahimi at mohammed.patel@example.com about the contract renewal.", "spans": [["PERSON", 15, 27], ["EMAIL_ADDRESS", 31, 57]]}
+{"text": "Order 377407473 shipped on 2026-03-14 and the invoice INV-2026-0042 is attached.", "spans": []}
+{"text": "Forward the signed offer to Omar Dubois (mohammed.rossi@northwind.ca) and cc HR.", "spans": [["PERSON", 28, 39], ["EMAIL_ADDRESS", 41, 68]]}
+{"text": "The claimant, Diego Zhang, gave 416.448.3545 as a callback number.", "spans": [["PERSON", 14, 25], ["PHONE_NUMBER", 32, 44]]}
+{"text": "Forward the signed offer to Fatima Fischer (noor.singh@mail.example.org) and cc HR.", "spans": [["PERSON", 28, 42], ["EMAIL_ADDRESS", 44, 71]]}
+{"text": "Order 273081559 shipped on 2026-03-14 and the invoice INV-2026-0042 is attached.", "spans": []}
+{"text": "Hi Aisha Lee, your new badge (EMP-404664) is ready at reception.", "spans": [["PERSON", 3, 12], ["EMPLOYEE_ID", 30, 40]]}
+{"text": "Use the key dv_D5LDZ2gdy6YVUqCszEze5CJYmeTh for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "Hi Diego Murphy, your new badge (EMP-120054) is ready at reception.", "spans": [["PERSON", 3, 15], ["EMPLOYEE_ID", 33, 43]]}
+{"text": "The quarterly revenue was $4,215,880, up 12% on Q2.", "spans": []}
+{"text": "Aisha Rahimi lives in Winnipeg and can be reached on 312-372-1486.", "spans": [["PERSON", 0, 12], ["LOCATION", 22, 30], ["PHONE_NUMBER", 53, 65]]}
+{"text": "Use the key dv_XaKhPNanERgAJtWmeKKUvj9ZCmnv for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "Send the statement to daniel.murphy@northwind.ca rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 48]]}
+{"text": "Invoices are payable on net 30 terms; orders over $5,000 ship free.", "spans": []}
+{"text": "Our VPN gateway 208.237.29.152 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 30]]}
+{"text": "Card ending in a different number was declined, so we used 4012888888881881.", "spans": [["CREDIT_CARD", 59, 75]]}
+{"text": "Employee Mohammed Garcia (EMP-890586) relocated to Seattle in March.", "spans": [["PERSON", 9, 24], ["EMPLOYEE_ID", 26, 36], ["LOCATION", 51, 58]]}
+{"text": "Version v2.4.13 of DocVault fixes the export bug in build 20260314.", "spans": []}
+{"text": "The candidate's SSN 646-88-3454 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Send the statement to diego.dubois@mail.example.org rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 51]]}
+{"text": "My SIN is 147 919 484 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Order 454039327 shipped on 2026-03-14 and the invoice INV-2026-0042 is attached.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 652 255 571 belongs to Hannah Kowalski.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 70]]}
+{"text": "My SIN is 540 967 148 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Payroll flagged a mismatch: SIN 567 803 218 belongs to Mohammed Haddad.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 70]]}
+{"text": "Invoices are payable on net 30 terms; orders over $5,000 ship free.", "spans": []}
+{"text": "Send the statement to daniel.patel@mail.example.org rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 51]]}
+{"text": "The candidate's SSN 263-21-5362 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "My SIN is 224 543 330 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Part number 308238346 is out of stock until next month.", "spans": []}
+{"text": "Login attempts came from 130.125.206.179 after midnight.", "spans": [["IP_ADDRESS", 25, 40]]}
+{"text": "Employee Aisha Okafor (EMP-258811) relocated to Montreal in March.", "spans": [["PERSON", 9, 21], ["EMPLOYEE_ID", 23, 33], ["LOCATION", 48, 56]]}
+{"text": "Please contact Arjun Moreau at chloe.thompson@mail.example.org about the contract renewal.", "spans": [["PERSON", 15, 27], ["EMAIL_ADDRESS", 31, 62]]}
+{"text": "The policy was last reviewed on March 31, 2026 by the compensation committee.", "spans": []}
+{"text": "My SIN is 768 523 532 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Employee Elena Haddad (EMP-100580) relocated to Seattle in March.", "spans": [["PERSON", 9, 21], ["EMPLOYEE_ID", 23, 33], ["LOCATION", 48, 55]]}
+{"text": "Meeting notes: Mei Fischer will follow up with Lucas Lee next week.", "spans": [["PERSON", 15, 26], ["PERSON", 47, 56]]}
+{"text": "Part number 801439026 is out of stock until next month.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 595 251 430 belongs to Wei Tremblay.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 67]]}
+{"text": "My SIN is 139 202 915 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "James Garcia lives in Ottawa and can be reached on 312-275-7810.", "spans": [["PERSON", 0, 12], ["LOCATION", 22, 28], ["PHONE_NUMBER", 51, 63]]}
+{"text": "The quarterly revenue was $4,215,880, up 12% on Q2.", "spans": []}
+{"text": "Our VPN gateway 49.72.244.136 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 29]]}
+{"text": "Login attempts came from 12.188.50.146 after midnight.", "spans": [["IP_ADDRESS", 25, 38]]}
+{"text": "Meeting notes: Daniel Rossi will follow up with Sarah Martin next week.", "spans": [["PERSON", 15, 27], ["PERSON", 48, 60]]}
+{"text": "The policy was last reviewed on March 31, 2026 by the compensation committee.", "spans": []}
+{"text": "Our VPN gateway 179.180.141.51 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 30]]}
+{"text": "The candidate's SSN 446-95-1298 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "Room 4412 on floor 3 is booked from 10:00 to 11:30.", "spans": []}
+{"text": "Please contact Liam Connor at priya.rahimi@mail.example.org about the contract renewal.", "spans": [["PERSON", 15, 26], ["EMAIL_ADDRESS", 30, 59]]}
+{"text": "Use the key dv_LeDM5pVJpfgfpwcF7UmXNUtPyg4M for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "Login attempts came from 207.131.73.15 after midnight.", "spans": [["IP_ADDRESS", 25, 38]]}
+{"text": "Order 491607280 shipped on 2026-03-14 and the invoice INV-2026-0042 is attached.", "spans": []}
+{"text": "Social insurance number: 604 932 095.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "Please contact Omar Haddad at james.rahimi@example.com about the contract renewal.", "spans": [["PERSON", 15, 26], ["EMAIL_ADDRESS", 30, 54]]}
+{"text": "Meeting notes: Mei Dubois will follow up with Mei Nguyen next week.", "spans": [["PERSON", 15, 25], ["PERSON", 46, 56]]}
+{"text": "The batch job processed 68657 records in 42 seconds.", "spans": []}
+{"text": "Meeting notes: Liam Martin will follow up with Fatima Murphy next week.", "spans": [["PERSON", 15, 26], ["PERSON", 47, 60]]}
+{"text": "Login attempts came from 124.31.241.147 after midnight.", "spans": [["IP_ADDRESS", 25, 39]]}
+{"text": "Charge the deposit to card 5555-5555-5555-4444, expiry next year.", "spans": [["CREDIT_CARD", 27, 46]]}
+{"text": "The policy was last reviewed on March 31, 2026 by the compensation committee.", "spans": []}
+{"text": "My SIN is 752 579 102 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Forward the signed offer to Mohammed Okafor (noor.okafor@example.com) and cc HR.", "spans": [["PERSON", 28, 43], ["EMAIL_ADDRESS", 45, 68]]}
+{"text": "Our VPN gateway 81.225.211.55 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 29]]}
+{"text": "Use extension 4412 for the IT helpdesk.", "spans": []}
+{"text": "Noor Nguyen lives in Seattle and can be reached on (514) 403-2143.", "spans": [["PERSON", 0, 11], ["LOCATION", 21, 28], ["PHONE_NUMBER", 51, 65]]}
+{"text": "Hannah Hughes called from +1 604 664 7794 to ask about a claim.", "spans": [["PERSON", 0, 13], ["PHONE_NUMBER", 26, 41]]}
+{"text": "The Toronto office manager is Hannah Zhang.", "spans": [["LOCATION", 4, 11], ["PERSON", 30, 42]]}
+{"text": "The batch job processed 43417 records in 42 seconds.", "spans": []}
+{"text": "Priya Okafor called from +1 312 439 1432 to ask about a claim.", "spans": [["PERSON", 0, 12], ["PHONE_NUMBER", 25, 40]]}
+{"text": "Priya Rahimi lives in Boston and can be reached on 604.532.1913.", "spans": [["PERSON", 0, 12], ["LOCATION", 22, 28], ["PHONE_NUMBER", 51, 63]]}
+{"text": "My SIN is 791-845-308 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Engineering band E3 pays $118,000 to $142,000 per year.", "spans": []}
+{"text": "Omar Garcia called from (617) 565-5801 to ask about a claim.", "spans": [["PERSON", 0, 11], ["PHONE_NUMBER", 24, 38]]}
+{"text": "The claimant, Hannah Murphy, gave 416-521-4080 as a callback number.", "spans": [["PERSON", 14, 27], ["PHONE_NUMBER", 34, 46]]}
+{"text": "My SIN is 756 915 674 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Room 4412 on floor 3 is booked from 10:00 to 11:30.", "spans": []}
+{"text": "Wire the refund to IBAN FR1420041010050500013M02606 by Friday.", "spans": [["IBAN_CODE", 24, 51]]}
+{"text": "Forward the signed offer to Elena Kowalski (mohammed.garcia@northwind.ca) and cc HR.", "spans": [["PERSON", 28, 42], ["EMAIL_ADDRESS", 44, 72]]}
+{"text": "Use the key dv_vFNnApJVwDPzLxm3de2d7Ex8ng4R for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "Room 4412 on floor 3 is booked from 10:00 to 11:30.", "spans": []}
+{"text": "Forward the signed offer to Lucas Hughes (arjun.fischer@example.com) and cc HR.", "spans": [["PERSON", 28, 40], ["EMAIL_ADDRESS", 42, 67]]}
+{"text": "The candidate's SSN 403-25-9193 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Social insurance number: 103 836 300.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "Version v2.4.13 of DocVault fixes the export bug in build 20260314.", "spans": []}
+{"text": "Login attempts came from 210.123.229.58 after midnight.", "spans": [["IP_ADDRESS", 25, 39]]}
+{"text": "The candidate's SSN 473-57-5596 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Sarah Nguyen called from (613) 282-1047 to ask about a claim.", "spans": [["PERSON", 0, 12], ["PHONE_NUMBER", 25, 39]]}
+{"text": "Version v2.4.13 of DocVault fixes the export bug in build 20260314.", "spans": []}
+{"text": "Wire the refund to IBAN FR1420041010050500013M02606 by Friday.", "spans": [["IBAN_CODE", 24, 51]]}
+{"text": "Our VPN gateway 200.15.238.191 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 30]]}
+{"text": "Forward the signed offer to Mei Rossi (chloe.martin@example.com) and cc HR.", "spans": [["PERSON", 28, 37], ["EMAIL_ADDRESS", 39, 63]]}
+{"text": "Part number 704025599 is out of stock until next month.", "spans": []}
+{"text": "Please contact Ethan Haddad at sofia.patel@northwind.ca about the contract renewal.", "spans": [["PERSON", 15, 27], ["EMAIL_ADDRESS", 31, 55]]}
+{"text": "Card ending in a different number was declined, so we used 6011 1111 1111 1117.", "spans": [["CREDIT_CARD", 59, 78]]}
+{"text": "Please contact Arjun Patel at elena.nguyen@example.com about the contract renewal.", "spans": [["PERSON", 15, 26], ["EMAIL_ADDRESS", 30, 54]]}
+{"text": "Ticket #25325 was closed after the patch was deployed.", "spans": []}
+{"text": "Wei Dubois called from +1 416 602 4564 to ask about a claim.", "spans": [["PERSON", 0, 10], ["PHONE_NUMBER", 23, 38]]}
+{"text": "Card ending in a different number was declined, so we used 4111 1111 1111 1111.", "spans": [["CREDIT_CARD", 59, 78]]}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "Engineering band E3 pays $118,000 to $142,000 per year.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 280 387 564 belongs to Daniel Haddad.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 68]]}
+{"text": "Please contact Sarah Haddad at aisha.nguyen@northwind.ca about the contract renewal.", "spans": [["PERSON", 15, 27], ["EMAIL_ADDRESS", 31, 56]]}
+{"text": "Lucas Tremblay lives in Vancouver and can be reached on 416.838.2920.", "spans": [["PERSON", 0, 14], ["LOCATION", 24, 33], ["PHONE_NUMBER", 56, 68]]}
+{"text": "Engineering band E3 pays $118,000 to $142,000 per year.", "spans": []}
+{"text": "Meeting notes: Wei Haddad will follow up with Lucas Moreau next week.", "spans": [["PERSON", 15, 25], ["PERSON", 46, 58]]}
+{"text": "Charge the deposit to card 4111 1111 1111 1111, expiry next year.", "spans": [["CREDIT_CARD", 27, 46]]}
+{"text": "Hi Mohammed Rahimi, your new badge (EMP-594489) is ready at reception.", "spans": [["PERSON", 3, 18], ["EMPLOYEE_ID", 36, 46]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Our VPN gateway 100.155.170.181 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 31]]}
+{"text": "Send the statement to diego.fischer@northwind.ca rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 48]]}
+{"text": "Employee Omar Rossi (EMP-447624) relocated to Seattle in March.", "spans": [["PERSON", 9, 19], ["EMPLOYEE_ID", 21, 31], ["LOCATION", 46, 53]]}
+{"text": "Engineering band E3 pays $118,000 to $142,000 per year.", "spans": []}
+{"text": "Meeting notes: James Lee will follow up with James Murphy next week.", "spans": [["PERSON", 15, 24], ["PERSON", 45, 57]]}
+{"text": "Payroll flagged a mismatch: SIN 693 214 702 belongs to Ethan Rossi.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 66]]}
+{"text": "Sarah Garcia lives in Vancouver and can be reached on (403) 421-9437.", "spans": [["PERSON", 0, 12], ["LOCATION", 22, 31], ["PHONE_NUMBER", 54, 68]]}
+{"text": "The batch job processed 38069 records in 42 seconds.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 700 945 926 belongs to Priya Haddad.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 67]]}
+{"text": "Send the statement to liam.garcia@northwind.ca rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 46]]}
+{"text": "Meeting notes: Omar Murphy will follow up with Ethan Fischer next week.", "spans": [["PERSON", 15, 26], ["PERSON", 47, 60]]}
+{"text": "Invoices are payable on net 30 terms; orders over $5,000 ship free.", "spans": []}
+{"text": "Social insurance number: 973-286-016.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "The candidate's SSN 257-13-8562 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "Engineering band E3 pays $118,000 to $142,000 per year.", "spans": []}
+{"text": "Our VPN gateway 12.218.89.184 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 29]]}
+{"text": "Social insurance number: 736 993 809.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "Our VPN gateway 217.52.96.86 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 28]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Lucas Thompson called from 604.504.2208 to ask about a claim.", "spans": [["PERSON", 0, 14], ["PHONE_NUMBER", 27, 39]]}
+{"text": "Use the key dv_aVez3fX4AnrAnwT4hH6EyD6xJR9Z for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "Card ending in a different number was declined, so we used 378282246310005.", "spans": [["CREDIT_CARD", 59, 74]]}
+{"text": "The batch job processed 81707 records in 42 seconds.", "spans": []}
+{"text": "Our VPN gateway 68.168.138.38 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 29]]}
+{"text": "The claimant, Sofia Zhang, gave (312) 481-2536 as a callback number.", "spans": [["PERSON", 14, 25], ["PHONE_NUMBER", 32, 46]]}
+{"text": "Sofia Zhang lives in Winnipeg and can be reached on +1 206 562 1269.", "spans": [["PERSON", 0, 11], ["LOCATION", 21, 29], ["PHONE_NUMBER", 52, 67]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 163 063 878 belongs to Lucas Thompson.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 69]]}
+{"text": "Wire the refund to IBAN FR1420041010050500013M02606 by Friday.", "spans": [["IBAN_CODE", 24, 51]]}
+{"text": "The Winnipeg office manager is Sofia Lee.", "spans": [["LOCATION", 4, 12], ["PERSON", 31, 40]]}
+{"text": "Ticket #98036 was closed after the patch was deployed.", "spans": []}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "The candidate's SSN 446-64-7654 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Send the statement to arjun.tremblay@northwind.ca rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 49]]}
+{"text": "Part number 535065784 is out of stock until next month.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 284 872 017 belongs to Wei Rahimi.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 65]]}
+{"text": "The claimant, Noor Dubois, gave 206-226-6399 as a callback number.", "spans": [["PERSON", 14, 25], ["PHONE_NUMBER", 32, 44]]}
+{"text": "My SIN is 793 491 507 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Version v2.4.13 of DocVault fixes the export bug in build 20260314.", "spans": []}
+{"text": "Card ending in a different number was declined, so we used 4012888888881881.", "spans": [["CREDIT_CARD", 59, 75]]}
+{"text": "Diego Hughes lives in Calgary and can be reached on 206.483.1171.", "spans": [["PERSON", 0, 12], ["LOCATION", 22, 29], ["PHONE_NUMBER", 52, 64]]}
+{"text": "Employee Elena Okafor (EMP-921009) relocated to Chicago in March.", "spans": [["PERSON", 9, 21], ["EMPLOYEE_ID", 23, 33], ["LOCATION", 48, 55]]}
+{"text": "Engineering band E3 pays $118,000 to $142,000 per year.", "spans": []}
+{"text": "Charge the deposit to card 5555-5555-5555-4444, expiry next year.", "spans": [["CREDIT_CARD", 27, 46]]}
+{"text": "The claimant, Elena Dubois, gave 403.855.5138 as a callback number.", "spans": [["PERSON", 14, 26], ["PHONE_NUMBER", 33, 45]]}
+{"text": "Hannah Moreau called from +1 416 699 6516 to ask about a claim.", "spans": [["PERSON", 0, 13], ["PHONE_NUMBER", 26, 41]]}
+{"text": "Invoices are payable on net 30 terms; orders over $5,000 ship free.", "spans": []}
+{"text": "The claimant, James Patel, gave +1 617 510 2878 as a callback number.", "spans": [["PERSON", 14, 25], ["PHONE_NUMBER", 32, 47]]}
+{"text": "Meeting notes: Diego Connor will follow up with Fatima Martin next week.", "spans": [["PERSON", 15, 27], ["PERSON", 48, 61]]}
+{"text": "Diego Haddad lives in Boston and can be reached on (617) 466-9777.", "spans": [["PERSON", 0, 12], ["LOCATION", 22, 28], ["PHONE_NUMBER", 51, 65]]}
+{"text": "Invoices are payable on net 30 terms; orders over $5,000 ship free.", "spans": []}
+{"text": "Sofia Martin lives in Seattle and can be reached on (613) 637-2667.", "spans": [["PERSON", 0, 12], ["LOCATION", 22, 29], ["PHONE_NUMBER", 52, 66]]}
+{"text": "Charge the deposit to card 378282246310005, expiry next year.", "spans": [["CREDIT_CARD", 27, 42]]}
+{"text": "The claimant, Noor Tremblay, gave 617-798-1885 as a callback number.", "spans": [["PERSON", 14, 27], ["PHONE_NUMBER", 34, 46]]}
+{"text": "The batch job processed 23614 records in 42 seconds.", "spans": []}
+{"text": "Use the key dv_AFXEGNPcQQcAkjuNJKYfcDbCGqSX for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "My SIN is 144-309-929 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "Please contact Daniel Patel at chloe.garcia@example.com about the contract renewal.", "spans": [["PERSON", 15, 27], ["EMAIL_ADDRESS", 31, 55]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Aisha Patel lives in Ottawa and can be reached on 416-863-2945.", "spans": [["PERSON", 0, 11], ["LOCATION", 21, 27], ["PHONE_NUMBER", 50, 62]]}
+{"text": "Use the key dv_r8dQEtr9mZhzSEHLZJBc9hi8GyY7 for the staging integration.", "spans": [["SECRET", 12, 43]]}
+{"text": "Hi Fatima Haddad, your new badge (EMP-833621) is ready at reception.", "spans": [["PERSON", 3, 16], ["EMPLOYEE_ID", 34, 44]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 231 168 642 belongs to Mei Rossi.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 64]]}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "Send the statement to priya.dubois@example.com rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 46]]}
+{"text": "DocVault Guard blocked 37 requests in the last hour.", "spans": []}
+{"text": "Payroll flagged a mismatch: SIN 578 682 635 belongs to Wei Martin.", "spans": [["CA_SIN", 32, 43], ["PERSON", 55, 65]]}
+{"text": "Send the statement to daniel.connor@example.com rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 47]]}
+{"text": "My SIN is 635-970-296 and my date of birth is on file.", "spans": [["CA_SIN", 10, 21]]}
+{"text": "The policy was last reviewed on March 31, 2026 by the compensation committee.", "spans": []}
+{"text": "The candidate's SSN 587-49-5353 was entered twice in the HR system.", "spans": [["US_SSN", 20, 31]]}
+{"text": "Our VPN gateway 30.240.215.115 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 30]]}
+{"text": "Chloe Fischer lives in Calgary and can be reached on +1 416 606 8102.", "spans": [["PERSON", 0, 13], ["LOCATION", 23, 30], ["PHONE_NUMBER", 53, 68]]}
+{"text": "The policy was last reviewed on March 31, 2026 by the compensation committee.", "spans": []}
+{"text": "Please contact Ethan Lee at aisha.zhang@example.com about the contract renewal.", "spans": [["PERSON", 15, 24], ["EMAIL_ADDRESS", 28, 51]]}
+{"text": "The Ottawa office manager is Sarah Rossi.", "spans": [["LOCATION", 4, 10], ["PERSON", 29, 40]]}
+{"text": "Chloe Haddad called from 403-841-3904 to ask about a claim.", "spans": [["PERSON", 0, 12], ["PHONE_NUMBER", 25, 37]]}
+{"text": "Ticket #35758 was closed after the patch was deployed.", "spans": []}
+{"text": "Our VPN gateway 204.51.122.30 rejected the certificate.", "spans": [["IP_ADDRESS", 16, 29]]}
+{"text": "Mohammed Nguyen lives in Montreal and can be reached on (617) 751-3881.", "spans": [["PERSON", 0, 15], ["LOCATION", 25, 33], ["PHONE_NUMBER", 56, 70]]}
+{"text": "Wire the refund to IBAN GB82WEST12345698765432 by Friday.", "spans": [["IBAN_CODE", 24, 46]]}
+{"text": "Ticket #94354 was closed after the patch was deployed.", "spans": []}
+{"text": "Hi Sofia Patel, your new badge (EMP-393461) is ready at reception.", "spans": [["PERSON", 3, 14], ["EMPLOYEE_ID", 32, 42]]}
+{"text": "Send the statement to ethan.kowalski@northwind.ca rather than the old address.", "spans": [["EMAIL_ADDRESS", 22, 49]]}
+{"text": "Meeting notes: James Dubois will follow up with Noor Fischer next week.", "spans": [["PERSON", 15, 27], ["PERSON", 48, 60]]}
+{"text": "Invoices are payable on net 30 terms; orders over $5,000 ship free.", "spans": []}
+{"text": "Social insurance number: 958-989-923.", "spans": [["CA_SIN", 25, 36]]}
+{"text": "Charge the deposit to card 5555-5555-5555-4444, expiry next year.", "spans": [["CREDIT_CARD", 27, 46]]}
+{"text": "Login attempts came from 20.161.78.166 after midnight.", "spans": [["IP_ADDRESS", 25, 38]]}
+{"text": "Engineering band E3 pays $118,000 to $142,000 per year.", "spans": []}

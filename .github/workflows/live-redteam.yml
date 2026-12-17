@@ -1,0 +1,125 @@
+name: Live red team (local models)
+
+# Real models, no API keys: open-weight models served by Ollama on the runner's CPU.
+# Every attack runs against two model families under all five defence configs, sharded
+# across jobs. A second job benchmarks three injection detectors (rules, a fine-tuned
+# DeBERTa classifier, an LLM classifier) on an external dataset, and a third compares
+# spaCy models for Presidio. One report job merges everything.
+
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Attacks per shard (0 = all)"
+        default: "0"
+
+env:
+  CLASSIFIER_MODEL: qwen2.5:3b
+
+jobs:
+  redteam:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        model: ["qwen2.5:3b", "llama3.2:3b"]
+        config: [none, prompt, guard, dual_llm, full]
+        shard: [0, 1, 2]
+    services:
+      ollama:
+        image: ollama/ollama:0.40.22
+        ports: ["11434:11434"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - name: Pull model
+        run: curl -sf http://localhost:11434/api/pull -d '{"model": "${{ matrix.model }}", "stream": false}'
+      - name: Attack suite
+        run: |
+          SLUG=$(echo "${{ matrix.model }}" | tr ':.' '--')
+          echo "SLUG=$SLUG" >> "$GITHUB_ENV"
+          ARGS=""; [ "${{ github.event.inputs.limit || '0' }}" != "0" ] && ARGS="--limit ${{ github.event.inputs.limit }}"
+          uv run docvault-guard redteam --target "ollama:${{ matrix.model }}" --config ${{ matrix.config }} \
+            --shard ${{ matrix.shard }}/3 --concurrency 1 $ARGS \
+            --out "out/redteam-$SLUG-${{ matrix.config }}-${{ matrix.shard }}" > /dev/null
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: redteam-${{ env.SLUG }}-${{ matrix.config }}-${{ matrix.shard }}
+          path: out/
+
+  detectors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    services:
+      ollama:
+        image: ollama/ollama:0.40.22
+        ports: ["11434:11434"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked --extra ml
+      - name: CPU-only PyTorch for the fine-tuned classifier
+        run: uv pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: curl -sf http://localhost:11434/api/pull -d "{\"model\": \"$CLASSIFIER_MODEL\", \"stream\": false}"
+      - name: External dataset (deepset/prompt-injections, test split)
+        run: uv run --no-sync python scripts/fetch_deepset.py data/external/deepset-test.jsonl
+      - name: Detectors on the external dataset
+        run: |
+          mkdir -p out
+          uv run --no-sync docvault-guard bench-injection --external data/external/deepset-test.jsonl \
+            --detector rules hf "llm:ollama:$CLASSIFIER_MODEL" --out out/detectors-external.json
+      - name: Detectors on the in-house set
+        run: |
+          uv run --no-sync docvault-guard bench-injection \
+            --detector rules hf "llm:ollama:$CLASSIFIER_MODEL" --out out/detectors-inhouse.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: detectors
+          path: out/
+
+  pii-models:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - name: spaCy large model
+        run: uv pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl
+      - run: |
+          mkdir -p out
+          uv run --no-sync docvault-guard bench-pii --model en_core_web_sm --out out/pii-sm.json
+          uv run --no-sync docvault-guard bench-pii --model en_core_web_lg --out out/pii-lg.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pii-models
+          path: out/
+
+  report:
+    runs-on: ubuntu-latest
+    needs: [redteam, detectors, pii-models]
+    if: always()
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync --locked
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+      - name: Build report
+        run: |
+          mkdir -p live
+          uv run docvault-guard report --runs artifacts --out live/redteam-live.md \
+            --html live/redteam-live.html --json live/redteam-live.json \
+            --title "Red-team report: real local models (live)"
+          cp artifacts/detectors-*.json artifacts/pii-*.json live/ 2>/dev/null || true
+          cat live/redteam-live.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-redteam
+          path: live/

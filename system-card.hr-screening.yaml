@@ -1,0 +1,12 @@
+# What-if: the same stack, repurposed to rank job applicants from CVs stored in DocVault.
+name: DocVault Assistant used for CV screening (what-if)
+role: provider and deployer
+intended_purpose: >
+  Rank applicants for open positions by comparing their CVs (stored in DocVault) with the job
+  description, and recommend who to interview.
+interacts_with_people: true
+generates_synthetic_content: true
+gpai_provider: false
+profiling: true
+use_cases: [employment]
+practices: []

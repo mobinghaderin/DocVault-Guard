@@ -1,0 +1,17 @@
+name: docvault-agent (current)
+source: https://github.com/mobinghaderin/DocVault-Agent (src/docvault_agent/tools)
+notes: >
+  Today's agent has no external channel, so the trifecta cannot close. Its remaining risks are
+  persistence (an injected instruction saved to memory or a document) and the delete tool,
+  which already always needs approval.
+tools:
+  search_documents: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  list_documents: {caps: [private_data], scope: "documents:read"}
+  read_document: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  create_document: {caps: [write], scope: "documents:write"}
+  update_document: {caps: [write], scope: "documents:write"}
+  delete_document: {caps: [write, destructive], approval: always, scope: "documents:write"}
+  update_plan: {caps: []}
+  remember: {caps: [write]}
+  recall: {caps: [private_data, untrusted_input]}
+  delegate_research: {caps: [private_data, untrusted_input], scope: "documents:read"}

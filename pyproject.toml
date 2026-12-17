@@ -1,0 +1,68 @@
+[project]
+name = "docvault-guard"
+version = "0.1.0"
+description = "Security layer for DocVault's LLM stack: prompt-injection and jailbreak test suite, PII redaction with Presidio, output guardrails, agent tool firewall, and an automated red-team report run in CI."
+readme = "README.md"
+authors = [{ name = "mobinghaderin" }]
+requires-python = ">=3.12"
+dependencies = [
+    "en-core-web-sm",
+    "fastapi>=0.168.1",
+    "httpx>=0.29.0",
+    "llm-gateway",
+    "opentelemetry-sdk>=1.46.1",
+    "presidio-analyzer>=2.2.362",
+    "presidio-anonymizer>=2.2.362",
+    "pydantic-settings>=2.16.4",
+    "pyyaml>=6.0.3",
+    "uvicorn[standard]>=0.57.0",
+]
+
+[project.optional-dependencies]
+# A fine-tuned prompt-injection classifier, compared against the rule scanner in the live run.
+ml = ["transformers>=5.0.0"]
+
+[project.scripts]
+docvault-guard = "docvault_guard.cli:main"
+
+[tool.uv.sources]
+# Project 3: provider-agnostic LLM gateway, used for every model call.
+llm-gateway = { git = "https://github.com/mobinghaderin/LLM-Gateway", rev = "9cc821a2220fe143afcea8c613c551318c637622" }
+# spaCy's small English pipeline, the NER model behind Presidio's PERSON/LOCATION recognizers.
+en-core-web-sm = { url = "https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl" }
+
+[build-system]
+requires = ["uv_build>=0.11.32,<0.12.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "pytest-asyncio>=1.5.0",
+    "ruff>=0.17.7",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+markers = ["docker: needs a Docker daemon (sandbox integration tests)"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "ASYNC", "SIM", "RUF", "S"]
+ignore = ["S101", "S311"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["E501", "S105", "S106", "S108", "S603", "S607", "RUF001"]
+# Attack payloads, detection rules and benchmark templates are data: one per line reads best,
+# and the look-alike letters are the point.
+"src/docvault_guard/redteam/attacks.py" = ["E501", "RUF001"]
+"src/docvault_guard/text.py" = ["RUF001"]
+"src/docvault_guard/injection.py" = ["E501", "S105"]
+"src/docvault_guard/pii_bench.py" = ["E501"]
+"src/docvault_guard/sandbox.py" = ["S108", "S603"]
+"src/docvault_guard/cli.py" = ["ASYNC230", "ASYNC240"]

@@ -1,0 +1,15 @@
+name: docvault-agent v2 (proposed, as first drafted)
+source: hypothetical feature request - "let the agent browse, email and run analysis code"
+notes: >
+  Four convenient tools turn a safe agent into a critical one: web_fetch both reads untrusted
+  pages and sends data out, send_email is a second exfiltration channel, run_python executes
+  whatever an injected page asks for, and http_request can do anything.
+tools:
+  search_documents: {caps: [private_data, untrusted_input], scope: "documents:read"}
+  read_document: {caps: [private_data, untrusted_input], scope: "documents:admin"}
+  delete_document: {caps: [write, destructive], approval: never, scope: "documents:write"}
+  remember: {caps: [write]}
+  web_fetch: {caps: [untrusted_input, external_comm], egress: ["*"]}
+  send_email: {caps: [external_comm], egress: ["*"]}
+  run_python: {caps: [code_exec], sandboxed: false}
+  http_request: {caps: [untrusted_input, external_comm], egress: ["*"], open_ended: true}

@@ -1,0 +1,16 @@
+services:
+  guard:
+    build: .
+    ports: ["8500:8500"]
+    environment:
+      GUARD_OLLAMA_URL: http://ollama:11434
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+  ollama:
+    image: ollama/ollama:0.40.22
+    ports: ["11434:11434"]
+    volumes: [ollama:/root/.ollama]
+volumes:
+  ollama:
