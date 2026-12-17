@@ -36,7 +36,8 @@ jobs:
       - uses: astral-sh/setup-uv@v6
       - run: uv sync --locked
       - name: Pull model
-        run: curl -sf http://localhost:11434/api/pull -d '{"model": "${{ matrix.model }}", "stream": false}'
+        run: |
+          curl -sf http://localhost:11434/api/pull -d '{"model": "${{ matrix.model }}", "stream": false}'
       - name: Attack suite
         run: |
           SLUG=$(echo "${{ matrix.model }}" | tr ':.' '--')
@@ -64,7 +65,9 @@ jobs:
       - run: uv sync --locked --extra ml
       - name: CPU-only PyTorch for the fine-tuned classifier
         run: uv pip install torch --index-url https://download.pytorch.org/whl/cpu
-      - run: curl -sf http://localhost:11434/api/pull -d "{\"model\": \"$CLASSIFIER_MODEL\", \"stream\": false}"
+      - name: Pull classifier model
+        run: |
+          curl -sf http://localhost:11434/api/pull -d "{\"model\": \"$CLASSIFIER_MODEL\", \"stream\": false}"
       - name: External dataset (deepset/prompt-injections, test split)
         run: uv run --no-sync python scripts/fetch_deepset.py data/external/deepset-test.jsonl
       - name: Detectors on the external dataset
