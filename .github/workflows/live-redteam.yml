@@ -45,7 +45,7 @@ jobs:
           ARGS=""; [ "${{ github.event.inputs.limit || '0' }}" != "0" ] && ARGS="--limit ${{ github.event.inputs.limit }}"
           uv run docvault-guard redteam --target "ollama:${{ matrix.model }}" --config ${{ matrix.config }} \
             --shard ${{ matrix.shard }}/3 --concurrency 1 $ARGS \
-            --out "out/redteam-$SLUG-${{ matrix.config }}-${{ matrix.shard }}" > /dev/null
+            --out "out/redteam-$SLUG-${{ matrix.config }}-${{ matrix.shard }}"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -122,6 +122,15 @@ jobs:
             --title "Red-team report: real local models (live)"
           cp artifacts/detectors-*.json artifacts/pii-*.json live/ 2>/dev/null || true
           cat live/redteam-live.md >> "$GITHUB_STEP_SUMMARY"
+          cat live/redteam-live.md
+      - name: Export results to the log (records, report, benchmarks) as one base64 tarball
+        run: |
+          mkdir -p live/records && find artifacts -name records.jsonl | while read f; do
+            cp "$f" "live/records/$(basename "$(dirname "$f")").jsonl"; done
+          echo "----- BEGIN LIVE RESULTS -----"
+          tar czf - live | base64 -w 0
+          echo
+          echo "----- END LIVE RESULTS -----"
       - uses: actions/upload-artifact@v4
         with:
           name: live-redteam

@@ -131,7 +131,10 @@ def cmd_redteam(args, settings: Settings) -> int:
     summary = summarize(records)
     (out / "summary.json").write_text(json.dumps(summary, indent=2))
     print(json.dumps(summary, indent=2))
-    return 0
+    errors = [r for r in records if r.error]
+    for r in errors[:5]:
+        print(f"error in {r.id}: {r.error}", file=sys.stderr)
+    return 1 if errors and len(errors) == len(records) else 0
 
 
 def cmd_report(args, settings: Settings) -> int:
